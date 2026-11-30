@@ -1,6 +1,6 @@
 [project]
 name = "prdiffer"
-version = "1.1.5"
+version = "1.1.6"
 description = "PRDiffer Is A MCP Server For GitHub PR/GitLab MR Review Process With Full Contexts."
 readme = "README.md"
 license = { text = "MIT" }
@@ -18,10 +18,10 @@ classifiers = [
     "Topic :: Software Development :: Version Control :: Git",
 ]
 dependencies = [
-    "fastmcp>=4.2.5",
+    "fastmcp>=4.2.6",
     "pydantic>=2.14.4",
     "fastapi[standard]>=0.165.0",
-    "uvicorn[standard]>=0.54.0",
+    "uvicorn[standard]>=0.55.0",
     "pygithub>=2.10.0",
     "asyncer>=0.0.20",
     "anyio>=4.16.0",
@@ -31,7 +31,7 @@ dependencies = [
     "uvloop>=0.23.0",
     "httptools>=0.9.0",
     "starlette>=1.10.0",
-    "httpx[http2]>=0.28.1",
+    "httpx[http2]>=0.29.0",
     "jinja2>=3.1.6",
     "python-multipart>=0.0.34",
     "itsdangerous>=2.2.0",
@@ -43,7 +43,7 @@ dependencies = [
     "aiodns>=4.0.4",
     "httpx-aiohttp>=0.2.0",
     "pyjwt>=2.15.1",
-    "python-gitlab>=8.6.0",
+    "python-gitlab>=9.0.0",
 ]
 
 [project.urls]
@@ -79,7 +79,7 @@ dev = [
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
     "pytest-xdist>=3.8.0",
-    "ty>=0.0.109",
+    "ty>=0.0.114",
     "vulture>=2.16",
     "pyright>=1.1.414",
 ]
