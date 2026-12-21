@@ -47,10 +47,18 @@ the launcher.
 
 ### Basic Usage
 
-1. Set your GitHub token:
+1. Set your token
+
+With GitHub
 
 ```bash
 export GITHUB_TOKEN=ghp_your_token_here
+```
+
+With GitLab
+
+```bash
+export GITLAB_TOKEN=your_token_here
 ```
 
 2. Start the MCP server:
