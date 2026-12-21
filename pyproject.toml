@@ -1,6 +1,6 @@
 [project]
 name = "prdiffer"
-version = "1.1.6"
+version = "1.1.7"
 description = "PRDiffer Is A MCP Server For GitHub PR/GitLab MR Review Process With Full Contexts."
 readme = "README.md"
 license = { text = "MIT" }
@@ -18,32 +18,32 @@ classifiers = [
     "Topic :: Software Development :: Version Control :: Git",
 ]
 dependencies = [
-    "fastmcp>=4.2.6",
+    "fastmcp>=4.2.10",
     "pydantic>=2.14.4",
-    "fastapi[standard]>=0.165.0",
-    "uvicorn[standard]>=0.55.0",
-    "pygithub>=2.10.0",
+    "fastapi[standard]>=0.168.3",
+    "uvicorn[standard]>=0.58.0",
+    "pygithub>=2.11.0",
     "asyncer>=0.0.20",
     "anyio>=4.16.0",
     "python-dotenv>=1.2.4",
     "dynaconf>=3.3.5",
-    "mcp>=2.3.0",
-    "uvloop>=0.23.0",
+    "mcp>=2.4.0",
+    "uvloop>=0.24.0",
     "httptools>=0.9.0",
-    "starlette>=1.10.0",
+    "starlette>=1.11.2",
     "httpx[http2]>=0.29.0",
     "jinja2>=3.1.6",
-    "python-multipart>=0.0.34",
+    "python-multipart>=0.0.37",
     "itsdangerous>=2.2.0",
-    "pyyaml>=6.0.4",
+    "pyyaml>=6.0.5",
     "h2>=4.4.1",
     "hpack>=4.2.0",
-    "hyperframe>=6.1.0",
+    "hyperframe>=6.2.0",
     "aiohttp>=3.14.5",
     "aiodns>=4.0.4",
-    "httpx-aiohttp>=0.2.0",
+    "httpx-aiohttp>=0.3.0",
     "pyjwt>=2.15.1",
-    "python-gitlab>=9.0.0",
+    "python-gitlab>=9.0.1",
 ]
 
 [project.urls]
@@ -74,12 +74,12 @@ exclude = ["**/.env", "**/.secrets.toml"]
 [dependency-groups]
 dev = [
     "hatchling>=1.33.0",
-    "ruff>=0.17.6",
+    "ruff>=0.17.8",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "pytest-xdist>=3.8.0",
-    "ty>=0.0.114",
+    "pytest-xdist>=3.9.0",
+    "ty>=1.5.0",
     "vulture>=2.16",
     "pyright>=1.1.414",
 ]
